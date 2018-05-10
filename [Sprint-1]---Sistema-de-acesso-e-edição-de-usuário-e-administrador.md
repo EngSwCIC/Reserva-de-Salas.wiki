@@ -1,0 +1,1 @@
+### Nesta Sprint, iniciamos o desenvolvimento do projeto.
