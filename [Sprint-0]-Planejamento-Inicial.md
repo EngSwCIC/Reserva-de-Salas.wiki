@@ -2,7 +2,7 @@ Neste sprint inicial, houveram reuniões de equipe afim de decidir papéis para 
 
 Os papéis decididos para a sprint 1 foram:
 
-* Thiago -> Scrum Master
+* Tiago -> Scrum Master
 * Rodrigo -> Desenvolvedor
 * Alex -> Desenvolvedor
 * Guilherme -> Desenvolvedor
