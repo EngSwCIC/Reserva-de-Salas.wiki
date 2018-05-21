@@ -1,3 +1,5 @@
+## Descrição geral da Sprint
+
 Nesta Sprint, iniciamos o desenvolvimento do projeto. Para essa sprint, foram definidas e pontuadas as seguintes histórias de usuário:
 
 1. Cadastro de usuário no sistema  ()
@@ -12,4 +14,19 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 * Alex Nascimento Souza - Scrum Master 
 * Guilherme da Silva F Lopes - Desenvolvedor
 * Rodrigo Demetrio - Desenvolvedor
-* Thiago Cabral - Desenvolvedor 
+* Thiago Cabral - Desenvolvedor
+
+## Descrição Individual do Desenvolvimento de cada História de Usuário
+
+### Cadastro de usuário no sistema
+
+### Realização de sessões de usuário no sistema
+
+### Criação de um perfil de usuário editável
+
+### Cadastro de administradores no sistema
+
+### Realização de sessões de administradores no sistema
+
+### Adição de novos administradores a partir de uma sessão de administrador
+
