@@ -29,5 +29,5 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 ### Realização de sessões de administradores no sistema
 
 ### Adição de novos administradores a partir de uma sessão de administrador
-Sendo um administrador cadastrado no sistema, temos um botão que leva o administrador a página chamada 'Backoffice'. Lá contém opções para o administrador adicionar novos administradores e também visualizar todos os usuários cadastrados no sistema. O administrador pode editar, visualizar ou excluir qualquer usuário cadastrador no sistema.
+Sendo um administrador cadastrado no sistema, temos um botão que leva o administrador a página chamada 'Backoffice'. Lá contém opções para o administrador adicionar novos administradores e também visualizar todos os usuários cadastrados no sistema. O administrador pode editar, visualizar ou excluir qualquer usuário cadastrado no sistema.
 
