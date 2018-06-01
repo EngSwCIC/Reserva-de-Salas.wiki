@@ -14,7 +14,7 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 * Alex Nascimento Souza - Scrum Master 
 * Guilherme da Silva F Lopes - Desenvolvedor
 * Rodrigo Demetrio - Desenvolvedor
-* Thiago Cabral - Desenvolvedor
+* Tiago Cabral - Desenvolvedor
 
 ## Descrição Individual do Desenvolvimento de cada História de Usuário
 
