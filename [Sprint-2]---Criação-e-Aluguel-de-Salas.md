@@ -32,4 +32,9 @@ Para a segunda sprint do projeto foi feita uma reunião presencial para discutir
 | [DT-03] | Eu como administrador autenticado, quero realizar sessões no sistema. | 3 | Alex | Nova feature |
 
 ## Resultados
-TODO
+
+Relatórios:
+
+* Burndown: ![Burndown]()
+
+* Velocity: ![Velocity]()
