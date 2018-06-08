@@ -35,6 +35,6 @@ Para a segunda sprint do projeto foi feita uma reunião presencial para discutir
 
 Relatórios:
 
-* Burndown: ![Burndown]()
+* Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/Sprint2/burndownSprint2.png)
 
-* Velocity: ![Velocity]()
+* Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/Sprint2/velocitySprint2.png)
