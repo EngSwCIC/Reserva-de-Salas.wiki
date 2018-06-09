@@ -9,7 +9,7 @@ Os papéis decididos para a sprint 1 foram:
 
 Relatórios:
 
-* Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/rodrigo/imagensWiki/burndownSprint0.png)
+* Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint0/burndownSprint0.png)
 
-* Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/rodrigo/imagensWiki/velocitySprint0.png)
+* Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint0/velocitySprint0.png)
 
