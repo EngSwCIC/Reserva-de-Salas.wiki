@@ -33,3 +33,10 @@ Sendo um administrador, o usuário pode entrar no sistema e ter os privilégios 
 ### Adição de novos administradores a partir de uma sessão de administrador
 Sendo um administrador cadastrado no sistema, temos um botão que leva o administrador a página chamada 'Backoffice'. Lá contém opções para o administrador adicionar novos administradores e também visualizar todos os usuários cadastrados no sistema. O administrador pode editar, visualizar ou excluir qualquer usuário cadastrado no sistema.
 
+## Resultados
+
+Relatórios:
+
+* Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint1/burndownSprint1.png)
+
+* Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint1/velocitysprint1.png)
