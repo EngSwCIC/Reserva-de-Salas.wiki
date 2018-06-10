@@ -37,6 +37,6 @@ Sendo um administrador cadastrado no sistema, temos um botão que leva o adminis
 
 Relatórios:
 
-* Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint1/burndownSprint1.png)
+* Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint0/burndownSprint0.png)
 
-* Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint1/velocitysprint1.png)
+* Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint0/velocitySprint0.png)
