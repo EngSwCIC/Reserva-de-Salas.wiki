@@ -5,7 +5,7 @@ Esta página se trata de uma avaliação, onde cada componente do grupo terá um
 ### Histórias de usuário
 | Nome da Branch | Feature Escolhida | Responsável |
 |:---:|:---:|:---:|
-|  | |  | Alex      |
-|  | |  | Guilherme |
-|  | |  | Rodrigo   |
-|  | |  | Tiago     |
+|  |   | Alex      |
+|  |   | Guilherme |
+|  |   | Rodrigo   |
+|  |   | Tiago     |
