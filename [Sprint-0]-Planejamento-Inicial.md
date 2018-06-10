@@ -7,9 +7,4 @@ Os papéis decididos para a sprint 1 foram:
 * Alex -> Desenvolvedor
 * Guilherme -> Desenvolvedor
 
-Relatórios:
-
-* Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint0/burndownSprint0.png)
-
-* Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint0/velocitySprint0.png)
 
