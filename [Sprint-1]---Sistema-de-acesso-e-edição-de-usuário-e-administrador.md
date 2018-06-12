@@ -1,13 +1,15 @@
-## Descrição geral da Sprint
+## Planejamento
 
-Nesta Sprint, iniciamos o desenvolvimento do projeto. Para essa sprint, foram definidas e pontuadas as seguintes histórias de usuário:
+# Sprint 1
 
-1. Cadastro de usuário no sistema  ()
-2. Realização de sessões de usuário no sistema ()
-3. Criação de um perfil de usuário editável()
-4. Cadastro de administradores no sistema ()
-5. Realização de sessões de administradores no sistema ()
-6. Adição de novos administradores a partir de uma sessão de administrador ()
+### Período
+
+**Início:** 01/05/2018
+
+**Fim:** 09/06/2018
+
+
+Nesta Sprint, iniciamos o desenvolvimento do projeto. Para essa sprint, foram definidas e pontuadas as histórias de usuário encontradas na tabela desta página.
 
 Foram definidos também as seguintes funções para cada membro da equipe:
 
@@ -16,18 +18,8 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 * Rodrigo Demetrio - Desenvolvedor
 * Tiago Cabral - Desenvolvedor
 
-# Sprint 2
-## Planejamento
 
-### Período
-**Início:** 23/05/2018
 
-**Fim:** 06/06/2018
-
-### Discussão
-**Scrum master:** Guilherme da Silva F Lopes
-
-Para a segunda sprint do projeto foi feita uma reunião presencial para discutirmos e decidirmos quais funcionalidades iremos pegar do product backlog e desenvolver. Além disso, pontuamos cada história e as atribuímos aos devidos desenvolvedores. Também incluímos algumas dívidas técnicas que ficaram da sprint passada.
 
 ### Histórias de usuário
 | Id | História de usuário | Pontuação | Responsável(eis) | Situação |
