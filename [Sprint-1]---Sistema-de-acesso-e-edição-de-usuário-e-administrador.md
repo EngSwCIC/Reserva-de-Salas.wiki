@@ -16,22 +16,32 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 * Rodrigo Demetrio - Desenvolvedor
 * Tiago Cabral - Desenvolvedor
 
-## Descrição Individual do Desenvolvimento de cada História de Usuário
+# Sprint 2
+## Planejamento
 
-### Cadastro de usuário no sistema
+### Período
+**Início:** 23/05/2018
 
-### Realização de sessões de usuário no sistema
+**Fim:** 06/06/2018
 
-### Criação de um perfil de usuário editável
+### Discussão
+**Scrum master:** Guilherme da Silva F Lopes
 
-### Cadastro de administradores no sistema
+Para a segunda sprint do projeto foi feita uma reunião presencial para discutirmos e decidirmos quais funcionalidades iremos pegar do product backlog e desenvolver. Além disso, pontuamos cada história e as atribuímos aos devidos desenvolvedores. Também incluímos algumas dívidas técnicas que ficaram da sprint passada.
+
+### Histórias de usuário
+| Id | História de usuário | Pontuação | Responsável(eis) | Situação |
+|:---:|:---|:---:|:---:|:---:|
+| [US-01] | Eu como usuário não autenticado, quero me cadastrar no sistema. | 2 | Todos | Nova feature |
+| [US-02] | Como usuário autenticado, eu quero realizar sessões no sistema. | 2 | Todos | Nova feature |
+| [US-03] | Eu como usuário autenticado, quero editar o meu perfil para atualizar meus dados pessoais. | 2 | Todos | Nova feature |
+| [US-04] | Eu como administrador não autenticado, quero me cadastrar no sistema. | 2 | Guilherme | Nova feature |
+| [US-05] | Eu como administrador autenticado, quero adicionar outros administradores. | 5 | Alex e Rodrigo | Nova feature |
+| [US-06] | Eu como administrador autenticado, quero realizar sessões no sistema. | 3 | Alex | Nova feature |
 
 
-### Realização de sessões de administradores no sistema
-Sendo um administrador, o usuário pode entrar no sistema e ter os privilégios que um administrador precisa, os quais são explicados no tópico seguinte.
 
-### Adição de novos administradores a partir de uma sessão de administrador
-Sendo um administrador cadastrado no sistema, temos um botão que leva o administrador a página chamada 'Backoffice'. Lá contém opções para o administrador adicionar novos administradores e também visualizar todos os usuários cadastrados no sistema. O administrador pode editar, visualizar ou excluir qualquer usuário cadastrado no sistema.
+
 
 ## Resultados
 
@@ -40,3 +50,11 @@ Relatórios:
 * Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint0/burndownSprint0.png)
 
 * Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint0/velocitySprint0.png)
+
+
+### Dívidas técnicas (Foram incluidas na próxima sprint)
+| Id | História de usuário | Pontuação | Responsável(eis) | Situação |
+|:---:|:---|:---:|:---:|:---:|
+| [US-04] | Eu como administrador não autenticado, quero me cadastrar no sistema. | 2 | Guilherme | Nova feature |
+| [US-05] | Eu como administrador autenticado, quero adicionar outros administradores. | 5 | Alex e Rodrigo | Nova feature |
+| [US-06] | Eu como administrador autenticado, quero realizar sessões no sistema. | 3 | Alex | Nova feature |
