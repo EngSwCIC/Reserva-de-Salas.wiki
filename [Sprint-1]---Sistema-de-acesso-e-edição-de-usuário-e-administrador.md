@@ -6,7 +6,7 @@
 
 **Início:** 01/05/2018
 
-**Fim:** 09/06/2018
+**Fim:** 09/05/2018
 
 
 Nesta Sprint, iniciamos o desenvolvimento do projeto. Para essa sprint, foram definidas e pontuadas as histórias de usuário encontradas na tabela desta página.
