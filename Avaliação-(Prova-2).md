@@ -5,7 +5,7 @@ Esta página se trata de uma avaliação, onde cada componente do grupo terá um
 ### Tabela principal
 | Nome da Branch | Feature Escolhida | Responsável |
 |:---:|:---:|:---:|
-|  |   | Alex      |
+| feature-test/us1-sprint2 |  "Eu como administrador, quero adicionar uma sala ao sistema para aluguel dos alunos" | Alex      |
 |  |   | Guilherme |
 |  |   | Rodrigo   |
 |  |   | Tiago     |
