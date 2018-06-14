@@ -7,5 +7,5 @@ Esta página se trata de uma avaliação, onde cada componente do grupo terá um
 |:---:|:---:|:---:|
 | feature-test/us1-sprint2 |  "Eu como administrador, quero adicionar uma sala ao sistema para aluguel dos alunos" | Alex      |
 | feature-test/us2-sprint2 |  "Eu como administrador, quero editar uma sala existente para manter os dados atualizados" | Guilherme |
-| feature-test/us4-sprint2 | "Eu como administrador, quero ver a lista de salas para verificar as salas existentes."  | Rodrigo   |
+| feature-test/us3-sprint2 | "Eu como administrador, quero ver a lista de salas para verificar as salas existentes."  | Rodrigo   |
 | feature-test/us-06-sprint2 |  "Eu como usuário autenticado, quero verificar a lista de salas disponíveis para alugar" | Tiago     |
