@@ -31,8 +31,10 @@ Para a segunda sprint do projeto foi feita uma reunião via plataforma virtual p
 
 ## Resultados
 
+Foi decidido que utilizaremos a sprint 4 para realizar os layouts, portanto nesta etapa realizamos somente as histórias de usuários.
+
 Relatórios:
 #TODO
-* Burndown: ![Burndown]()
+* Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint%203/burndownSprint3.png)
 
-* Velocity: ![Velocity]()
+* Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/sprint%203/velocitySprint3.png)
