@@ -21,14 +21,6 @@ Para a segunda sprint do projeto foi feita uma reunião via plataforma virtual p
 | [US-05] | Eu como usuário cadastrado quero ver o histórico de aluguéis para que eu possa ter o controle dos meus aluguéis. | 8| Alex | Nova feature |
 
 
-
-### Layouts
-| Id | História de usuário | Pontuação | Responsável(eis) | Situação |
-|:---:|:---|:---:|:---:|:---:|
-| [LAYOUT] | Tela de Login | 8 | Todos | Nova feature |
-| [LAYOUT] | Tela de Backoffice | 8 | Todos | Nova feature |
-| [LAYOUT] | Tela menu do usuário | 8 | Todos | Nova feature |
-
 ## Resultados
 
 Foi decidido que utilizaremos a sprint 4 para realizar os layouts, portanto nesta etapa realizamos somente as histórias de usuários.
