@@ -9,7 +9,7 @@
 ### Discussão
 **Scrum master:** Tiago
 
-Para a quarta sprint do projeto foi feita uma reunião via plataforma virtual para discutirmos e decidirmos quais funcionalidades iremos pegar do product backlog e desenvolver. Além disso, pontuamos cada história e as atribuímos aos devidos desenvolvedores. Também iniciamos o layout do sistema.
+Para a quarta sprint do projeto foi feita uma reunião via plataforma virtual para discutirmos e decidirmos quais funcionalidades iremos pegar do product backlog e desenvolver. Além disso, pontuamos cada história e as atribuímos aos devidos desenvolvedores. Esta sprint foi reservada para implementarmos a aplicação no Heroku, realizar os testes finais e desenvolver o layout do sistema.
 
 ### Teste Finais
 | Id | História de usuário | Pontuação | Responsável(eis) | Situação |
