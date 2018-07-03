@@ -16,6 +16,10 @@ Para a quarta sprint do projeto foi feita uma reunião via plataforma virtual pa
 |:---:|:---|:---:|:---:|:---:|
 | [TESTES] | Testes finais no RSpec | 8 | Alex | Nova feature |
 
+### Servidor
+| Id | História de usuário | Pontuação | Responsável(eis) | Situação |
+|:---:|:---|:---:|:---:|:---:|
+| [PRODUÇÂO] | Colocar aplicação no Heroku | 13 | Todos | Nova feature |
 
 
 ### Layouts
