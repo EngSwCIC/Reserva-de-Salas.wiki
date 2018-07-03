@@ -32,7 +32,7 @@ Para a quarta sprint do projeto foi feita uma reunião via plataforma virtual pa
 ## Resultados
 
 Relatórios:
-#TODO
-* Burndown: ![Burndown]()
 
-* Velocity: ![Velocity]()
+* Burndown: ![Burndown](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/Sprint4/burndownSprint4.png)
+
+* Velocity: ![Velocity](https://github.com/EngSwCIC/Reserva-de-Salas/blob/imagens/wiki/Sprint4/velocitySprint4.png)
