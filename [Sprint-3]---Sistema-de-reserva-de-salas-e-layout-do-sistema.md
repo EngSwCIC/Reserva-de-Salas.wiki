@@ -14,11 +14,11 @@ Para a segunda sprint do projeto foi feita uma reunião via plataforma virtual p
 ### Histórias de usuário
 | Id | História de usuário | Pontuação | Responsável(eis) | Situação |
 |:---:|:---|:---:|:---:|:---:|
-| [US-01] | Eu como usuário autenticado, quero alugar uma sala no sistema para utiliza-lá em determinado período | 21 | Tiago | Nova feature |
-| [US-02] | Eu como usuário autenticado, quero visualizar as informações de uma sala no sistema para saber os aluguéis dela | 8 | Todos | Nova feature |
-| [US-03] | Eu como administrador gostaria de editar os aluguéis de uma determinada sala. | 5 | Rodrigo e Guilherme | Nova feature |
-| [US-04] | Eu como usuário quero cancelar (delete) um aluguel de uma sala para liberar disponibilidade a outro usuário. | 5 | Alex | Nova feature |
-| [US-05] | Eu como usuário cadastrado quero ver o histórico de aluguéis para que eu possa ter o controle dos meus aluguéis. | 8| Alex | Nova feature |
+| [US-01] | Eu como usuário autenticado, quero reservar uma sala no sistema para utiliza-lá em determinado período | 21 | Tiago | Nova feature |
+| [US-02] | Eu como usuário autenticado, quero visualizar as informações de uma sala no sistema para saber as reservas dela | 8 | Todos | Nova feature |
+| [US-03] | Eu como administrador gostaria de editar as reservas de uma determinada sala. | 5 | Rodrigo e Guilherme | Nova feature |
+| [US-04] | Eu como usuário quero cancelar (delete) uma reserva de uma sala para liberar disponibilidade a outro usuário. | 5 | Alex | Nova feature |
+| [US-05] | Eu como usuário cadastrado quero ver o histórico de reservas para que eu possa ter o controle das minhas reservas. | 8| Alex | Nova feature |
 
 
 ## Resultados
