@@ -15,11 +15,11 @@ Para a segunda sprint do projeto foi feita uma reunião presencial para discutir
 | Id | História de usuário | Pontuação | Responsável(eis) | Situação |
 |:---:|:---|:---:|:---:|:---:|
 | [US-00] | Criar Modelo Relacional do Sistema | 8 | Todos | Nova feature |
-| [US-01] | Eu como administrador, quero adicionar uma sala ao sistema para aluguel dos alunos. | 8 | Rodrigo e Alex | Nova feature |
+| [US-01] | Eu como administrador, quero adicionar uma sala ao sistema para reserva dos alunos. | 8 | Rodrigo e Alex | Nova feature |
 | [US-02] | Eu como administrador, quero editar uma sala existente para manter os dados atualizados. | 3 | Guilherme | Nova feature |
 | [US-03] | Eu como administrador, quero deletar uma sala do sistema para manter a lista de salas organizada. | 3 | Alex | Nova feature |
 | [US-04] | Eu como administrador, quero ver a lista de salas para verificar as salas existentes. | 3 | Rodrigo | Nova feature |
-| [US-05] | Eu como usuário autenticado, quero alugar uma sala no sistema para utiliza-lá em determinado período. | 21 | Tiago | Nova feature |
+| [US-05] | Eu como usuário autenticado, quero reservar uma sala no sistema para utiliza-lá em determinado período. | 21 | Tiago | Nova feature |
 | [US-06] | Como um usuário autenticado, desejo finalizar minha sessão no site, para poder manter minha conta segura em dispositivos públicos. | 3 | Guilherme | Nova feature |
 | [US-07] | Eu como usuário autenticado, quero visualizar as informações de uma sala no sistema para saber os dados dela. | 21 | Todos | Nova feature |
 
