@@ -1,0 +1,21 @@
+Nesta Sprint, daremos procedimento na segunda parte do projeto. Para essa sprint, foram definidas e pontuadas as histórias de usuário encontradas na tabela desta página.
+
+Foram definidos também as seguintes funções para cada membro da equipe:
+
+*  - Scrum Master 
+*  - Product Owner
+*  - Desenvolvedor
+*  - Desenvolvedor
+* Felipe Rodrigues - Desenvolvedor
+
+
+ 
+
+### Histórias de usuário
+| Id | História de usuário | Pontuação | Responsável(eis) | Situação |
+|:---:|:---|:---:|:---:|:---:|
+| [US-03] | Como administrador autenticado do sistema quero visualizar as salas ocupadas na semana. | 2 | Felipe | Nova feature |
+| [US-10] | Como usuário do sistema quero que uma reserva de uma sala disponível seja confirmada imediatamente. | 2 | Diogo | Nova feature |
+| [US-06] | Como usuário do sistema quero obter notificações por email em caso de mudança de status em minha solicitação de reserva. | 2 | André | Nova feature |
+| [US-07] | Como administrador autenticado do sistema eu quero avaliar situações que dois usuário precisam da mesma sala no mesmo dia e hora.| 2 | Lucas | Nova feature |
+| [] |  | | Gabriel | Nova feature |
