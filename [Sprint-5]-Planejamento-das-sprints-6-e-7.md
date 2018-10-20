@@ -5,5 +5,5 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 * Gabriel Rodrigues - Scrum Master 
 * Felipe Rodrigues - Product Owner
 * Diogo Pontes - Desenvolvedor
-* André Souto - Desenvolvedor
+* André Luis Souto - Desenvolvedor
 * Lucas Ribas - Desenvolvedor
