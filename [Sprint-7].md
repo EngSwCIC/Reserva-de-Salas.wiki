@@ -2,11 +2,11 @@ Nesta Sprint, daremos procedimento na segunda parte do projeto. Para essa sprint
 
 Foram definidos também as seguintes funções para cada membro da equipe:
 
-*  - Scrum Master 
-*  - Product Owner
-*  - Desenvolvedor
-*  - Desenvolvedor
-* Felipe Rodrigues - Desenvolvedor
+*  Diogo Pontes - Scrum Master 
+*  André Luis Souto - Product Owner
+*  Lucas Ribas - Desenvolvedor
+*  Gabriel Rodrigues - Desenvolvedor
+*  Felipe Rodrigues - Desenvolvedor
 
 
  
