@@ -29,4 +29,6 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 | [US-08] | Como usuário autenticado do sistema eu quero filtrar a lista de salas para reserva pelo tipo de sala. | 2 | Lucas | Nova feature |
 
 ### Histórias Pendentes
+| Id | História de usuário | Pontuação | Responsável(eis) | Situação |
+|:---:|:---|:---:|:---:|:---:|
 | [US-02] | Como usuário autenticado do sistema eu quero informar para qual o propósito irei usar a sala ao fazer uma reserva| 2 | Gabriel | Nova feature |
