@@ -11,6 +11,8 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 ## Metrics:
 
  * ABC Score: ![ABC Score](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_flog1.png)
+
+
  * Complexidade Ciclomática: ![CC1](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_saikuro1.png)
 ![CC2](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_saikuro2.png)
 ![CC3](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_saikuro3.png)
@@ -19,3 +21,5 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 ![CC6](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_saikuro6.png)
 ![CC7](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_saikuro7.png)
 ![CC8](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_saikuro8.png)
+
+ * SimpleCov: ![SimpleCov](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/testes_rspec.png)
