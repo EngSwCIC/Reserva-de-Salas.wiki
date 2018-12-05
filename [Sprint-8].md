@@ -7,3 +7,7 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 * Diogo Pontes - Desenvolvedor
 * Gabriel Rodrigues - Desenvolvedor
 * André Luis Souto - Desenvolvedor
+
+Metrics:
+
+ ![ABC Score](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_flog1.png)
