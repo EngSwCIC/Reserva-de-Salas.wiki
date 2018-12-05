@@ -10,4 +10,4 @@ Foram definidos também as seguintes funções para cada membro da equipe:
 
 ## Metrics:
 
- *ABC Score: ![ABC Score](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_flog1.png)
+ * ABC Score: ![ABC Score](https://github.com/EngSwCIC/Reserva-de-Salas/blob/develop2/prints/metric_flog1.png)
