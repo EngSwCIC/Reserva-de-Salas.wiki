@@ -27,4 +27,10 @@
 * Amadeu Linhares
 
 ## Política de Branch
-
+**Branches criadas**
+* dev01-19 (Branch para desenvolvimento)
+* issue9   (Branch para desenvolvimento da feature #9)
+* issue76  (Branch para desenvolvimento da feature #76)
+* issue77  (Branch para desenvolvimento da feature #77)
+* issue89  (Branch para desenvolvimento da feature #89)
+* issue90  (Branch para desenvolvimento da feature #90)
