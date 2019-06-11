@@ -44,8 +44,8 @@
 * A princípio, será definida como "releasebranch"
 
 ### Backlog para a próxima Sprint
-* [US-05] Eu como administrador autenticado, quero adicionar outros administradores. #9 (2 pontos de história)
+* [US-05] Eu como administrador autenticado, quero adicionar outros administradores. #9 (5 pontos de história)
 * [US-02] Como usuário autenticado do sistema eu quero informar para qual o propósito irei usar a sala ao fazer uma reserva #76 (2 pontos de história)
-* Como um administrador, eu gostaria de cadastrar novos usuários #90 (2 pontos de história)
-* Como um administrador, eu gostaria de gerenciar os usuários cadastrados #89 (2 pontos de história)
+* Como um administrador, eu gostaria de cadastrar novos usuários #90 (3 pontos de história)
+* Como um administrador, eu gostaria de gerenciar os usuários cadastrados #89 (CONVERTIDA EM UM EPIC)
 * [US-09] Como usuário autenticado no sistema eu quero ver a lista de salas pela capacidade máxima de alunos #77 (2 pontos de história)
