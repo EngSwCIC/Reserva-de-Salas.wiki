@@ -1,4 +1,4 @@
-# Segunda Sprint (12/06/2019)
+# Segunda Sprint (14/06/2019)
 
 ***
 
@@ -28,9 +28,24 @@
 
 ## Política de Branch
 **Branches criadas**
-* dev01-19 (Branch para desenvolvimento)
-* issue9   (Branch para desenvolvimento da feature #9)
-* issue76  (Branch para desenvolvimento da feature #76)
-* issue77  (Branch para desenvolvimento da feature #77)
-* issue89  (Branch para desenvolvimento da feature #89)
-* issue90  (Branch para desenvolvimento da feature #90)
+
+**1.** dev01-19 (Branch para desenvolvimento)
+
+**2.** issue9   (Branch para desenvolvimento da feature #9)
+* Como administrador autenticado, eu quero adicionar outros administradores
+
+**3.** issue76  (Branch para desenvolvimento da feature #76)
+* Como usuário autenticado do sistema, eu quero informar para qual o propósito irei usar a sala ao fazer uma reserva
+
+**4.** issue77  (Branch para desenvolvimento da feature #77)
+* Como usuário autenticado do sistema, eu quero ver a lista de salas pela capacidade máxima de alunos   
+
+**5.** issue89  (Branch para desenvolvimento da feature #89)
+* Como administrador autenticado, eu quero gerenciar os usuários cadastrados
+
+**6.** issue90  (Branch para desenvolvimento da feature #90)
+* Como administrador autenticado, eu quero cadastrar novos usuários   
+
+## Backlog da Sprint
+**Informações importantes**
+* A funcionalidade 
