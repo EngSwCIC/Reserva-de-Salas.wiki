@@ -30,6 +30,7 @@
 **Branches criadas**
 
 **1.** dev01-19 (Branch para desenvolvimento)
+* Espaço para desenvolvimento e teste de integração
 
 **2.** issue9   (Branch para desenvolvimento da feature #9)
 * Como administrador autenticado, eu quero adicionar outros administradores
