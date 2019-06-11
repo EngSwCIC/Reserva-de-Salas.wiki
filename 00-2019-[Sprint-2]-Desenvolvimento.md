@@ -48,4 +48,11 @@
 
 ## Backlog da Sprint
 **Informações importantes**
-* A funcionalidade 
+
+**1.** Funcionalidade #89 Como administrador autenticado, eu quero gerenciar os usuários cadastrados 
+A funcionalidade #89 será convetida em um **Epic**, pois concluímos que a proposta desta história de usuário é muito ampla. Por hora, as seguintes histórias serão adicionadas ao Epic **Gerenciar Usuários Cadastrados**:
+* Como administrador autenticado, eu quero listar os usuários cadastrados
+* Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética
+* Como administrador autenticado, eu quero visualizar o cadastro de um usuário
+* Como administrador autenticado, eu quero editar o cadastro de um usuário
+* Como administrador autenticado, eu quero excluir o cadastro de um usuário
