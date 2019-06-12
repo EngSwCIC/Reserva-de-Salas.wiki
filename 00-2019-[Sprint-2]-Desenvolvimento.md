@@ -7,7 +7,7 @@
 * Danilo Félix de Castro Pereira
 * Amadeu Linhares
 * Arthur Ribeiro
-* Otávio
+* Otávio Souza de Oliveira
 
 ## Papéis dos membros
 
@@ -15,7 +15,7 @@
 * Thiago de Oliveira Albuquerque 
 
 **Product Owner**
-* Otávio
+* Otávio Souza de Oliveira
 
 **Auxiliar a correção e criação de requisitos**
 * Danilo Félix de Castro Pereira
