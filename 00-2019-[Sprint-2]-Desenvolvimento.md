@@ -52,12 +52,16 @@
 
 **Funcionalidade #89 Como administrador autenticado, eu quero gerenciar os usuários cadastrados** 
 
-**1.** A funcionalidade #89 será convetida em um **Epic**, pois concluímos que a proposta desta história de usuário é muito ampla. Por hora, as seguintes histórias serão adicionadas ao Epic **Gerenciar Usuários Cadastrados**:
+**1.** A funcionalidade #89 será convetida em um **Epic**, pois concluímos que a proposta desta história de usuário é muito ampla. Por hora, as seguintes histórias serão adicionadas ao Epic **[US-11] Como administrador autenticado, eu quero gerenciar os usuários cadastrados**:
 
-* Como administrador autenticado, eu quero listar os usuários cadastrados
-* Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética
-* Como administrador autenticado, eu quero visualizar o cadastro de um usuário
-* Como administrador autenticado, eu quero editar o cadastro de um usuário
-* Como administrador autenticado, eu quero excluir o cadastro de um usuário
+* [US-12] Como administrador autenticado, eu quero listar os usuários cadastrados
+* [US-13] Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética
+* [US-14] Como administrador autenticado, eu quero visualizar o cadastro de um usuário
+* [US-15] Como administrador autenticado, eu quero pesquisar os usuários listados pelo nome
+* [US-16] Como administrador autenticado, eu quero pesquisar os usuários listados pelo curso
+* [US-17] Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação 
+* [US-18] Como administrador autenticado, eu quero pesquisar os usuários listados pelo status no sistema (usuário comum ou administrador)
+* [US-19] Como administrador autenticado, eu quero editar o cadastro de um usuário
+* [US-20] Como administrador autenticado, eu quero excluir o cadastro de um usuário
 
 **2.** A funcionalidade de cadastrar um usuário, como administrador autenticado, será mantida como já está implementada, pois não é uma prioridade atribuí-la ao gerenciamento, por enquanto.
