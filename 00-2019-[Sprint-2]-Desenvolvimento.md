@@ -48,6 +48,18 @@
 * Como administrador autenticado, eu quero cadastrar novos usuários   
 
 ## Backlog da Sprint
+
+**1.** [US-05] Eu como administrador autenticado, quero adicionar outros administradores. #9
+ 
+**2.** [US-02] Como usuário autenticado do sistema eu quero informar para qual o propósito irei usar a sala ao fazer uma reserva #76
+
+**3.** [US-09] Como usuário autenticado no sistema eu quero ver a lista de salas pela capacidade máxima de alunos #77
+
+**4.** _[US-11] Como um administrador, eu gostaria de gerenciar os usuários cadastrados #89_ (Convertida em um EPIC)
+* [US-12] Como administrador autenticado, eu quero ver a lista de usuários cadastrados no sistema #92
+
+**5.** Como um administrador, eu gostaria de cadastrar novos usuários #90
+
 ### Informações importantes
 
 **Funcionalidade #89 Como administrador autenticado, eu quero gerenciar os usuários cadastrados** 
