@@ -32,36 +32,26 @@
 **1.** dev01-19 (Branch para desenvolvimento)
 * Espaço para desenvolvimento e teste de integração
 
-**2.** issue9   (Branch para desenvolvimento da feature #9)
-* Como administrador autenticado, eu quero adicionar outros administradores
+**2.** issue93   (Branch para desenvolvimento da feature #93)
+* [US-13] Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética
 
-**3.** issue76  (Branch para desenvolvimento da feature #76)
-* Como usuário autenticado do sistema, eu quero informar para qual o propósito irei usar a sala ao fazer uma reserva
+**3.** issue94  (Branch para desenvolvimento da feature #94)
+* [US-14] Como administrador autenticado, eu quero visualizar o cadastro de um usuário
 
-**4.** issue77  (Branch para desenvolvimento da feature #77)
-* Como usuário autenticado do sistema, eu quero ver a lista de salas pela capacidade máxima de alunos   
+**4.** issue95  (Branch para desenvolvimento da feature #95)
+* [US-15] Como administrador autenticado, eu quero pesquisar os usuários listados pelo nome 
 
-**5.** issue89  (Branch para desenvolvimento da feature #89)
-* Como administrador autenticado, eu quero gerenciar os usuários cadastrados
+**5.** issue96  (Branch para desenvolvimento da feature #96)
+* [US-16] Como administrador autenticado, eu quero pesquisar os usuários listados pelo curso
 
-**6.** issue90  (Branch para desenvolvimento da feature #90)
-* Como administrador autenticado, eu quero cadastrar novos usuários   
+**6.** issue97  (Branch para desenvolvimento da feature #97)
+* [US-17] Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação  
 
 ## Backlog da Sprint
-### Informações importantes
 
-**Funcionalidade #89 Como administrador autenticado, eu quero gerenciar os usuários cadastrados** 
+* [US-13] Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética #93
+* [US-14] Como administrador autenticado, eu quero visualizar o cadastro de um usuário #94
+* [US-15] Como administrador autenticado, eu quero pesquisar os usuários listados pelo nome #95
+* [US-16] Como administrador autenticado, eu quero pesquisar os usuários listados pelo curso #96
+* [US-17] Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação #97 
 
-**1.** A funcionalidade #89 será convetida em um **Epic**, pois concluímos que a proposta desta história de usuário é muito ampla. Por hora, as seguintes histórias serão adicionadas ao Epic **[US-11] Como administrador autenticado, eu quero gerenciar os usuários cadastrados**:
-
-* [US-12] Como administrador autenticado, eu quero listar os usuários cadastrados
-* [US-13] Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética
-* [US-14] Como administrador autenticado, eu quero visualizar o cadastro de um usuário
-* [US-15] Como administrador autenticado, eu quero pesquisar os usuários listados pelo nome
-* [US-16] Como administrador autenticado, eu quero pesquisar os usuários listados pelo curso
-* [US-17] Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação 
-* [US-18] Como administrador autenticado, eu quero pesquisar os usuários listados pelo status no sistema (usuário comum ou administrador)
-* [US-19] Como administrador autenticado, eu quero editar o cadastro de um usuário
-* [US-20] Como administrador autenticado, eu quero excluir o cadastro de um usuário
-
-**2.** A funcionalidade de cadastrar um usuário, como administrador autenticado, será mantida como já está implementada, pois não é uma prioridade atribuí-la ao gerenciamento, por enquanto.
