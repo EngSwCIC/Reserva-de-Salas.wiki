@@ -66,5 +66,9 @@
 
 * Como um administrador, eu gostaria de cadastrar novos usuários #90
 
- 
+#Conclusão
+
+<p>Com a finalização do projeto, podemos destacar principalmente as dificuldades encontradas e o que aprendemos ao realizar esse projeto utilizando Scrum que é metologia ágil para gestão e planejamento de projetos de software.</p> 
+<p>As principais dificuldades encontradas para a realização do projeto foram planejamentos e a distribuição de papéis para cada sprint, houveram muitos dificuldades de alguns membros do grupo em realizar o papel a que era devido.</p>
+<p>Porém por outro lado houve muitos aprendizados referentes ao modelo de gestão do projeto utilizando a plataforma github, para criação das funcionalidades previstas em branches separadas, para gestão do grupo com as histórias de usuário e na refatoração do projeto com a junção de todas as funcionalidades. Além do aprendizado referente ao BDD e TDD e sua devida importância, para garantir a integridade de código e se funcionalidade requerida esta de acordo com o que foi proposto.</p>  
 
