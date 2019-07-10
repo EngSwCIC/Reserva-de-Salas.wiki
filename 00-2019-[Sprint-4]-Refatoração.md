@@ -48,6 +48,7 @@
 * [US-17] Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação  
 
 ## Backlog da Sprint
+Como o objetivo da sprint é refatorar tudo o que já foi feito anteriormente pelo grupo, o Backlog da Sprint será composto por todas as funcionalidades implementadas pela equipe, ao todo 10. Segue abaixo: 
 
 * [US-13] Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética #93
 * [US-14] Como administrador autenticado, eu quero visualizar o cadastro de um usuário #94
