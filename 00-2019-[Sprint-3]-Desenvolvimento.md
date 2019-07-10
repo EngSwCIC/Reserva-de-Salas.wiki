@@ -23,7 +23,7 @@
 **Desenvolvedor**
 * Arthur Ribeiro
 
-**Desenvolvedor**
+**Nenhuma contribuição**
 * Amadeu Linhares
 
 ## Política de Branch
