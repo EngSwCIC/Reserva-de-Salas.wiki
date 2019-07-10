@@ -55,3 +55,11 @@
 * [US-16] Como administrador autenticado, eu quero pesquisar os usuários listados pelo curso #96
 * [US-17] Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação #97 
 
+### Histórias de usuário
+| Id | História de usuário | Pontuação | Responsável | Situação |
+|:---:|:---|:---:|:---:|:---:|
+| [US-13] | Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética #93 | 3 | Otávio Souza |  |
+| [US-14] | Como administrador autenticado, eu quero visualizar o cadastro de um usuário #94 | 2 | Arthur Ribeiro |  |
+| [US-15] | Como administrador autenticado, eu quero pesquisar os usuários listados pelo nome #95 | 3 | Otávio Souza |  |
+| [US-16] | Como administrador autenticado, eu quero pesquisar os usuários listados pelo curso #96 | 3 | Danilo Félix |  |
+| [US-17] | Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação #97 | 3 | Thiago de Oliveira |  |
