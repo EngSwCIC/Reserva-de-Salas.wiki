@@ -77,3 +77,13 @@
 * [US-20] Como administrador autenticado, eu quero excluir o cadastro de um usuário #100
 
 **2.** A funcionalidade de cadastrar um usuário, como administrador autenticado, será mantida como já está implementada, pois não é uma prioridade atribuí-la ao gerenciamento, por enquanto.
+
+### Histórias de usuário
+| Id | História de usuário | Pontuação | Responsável | Situação |
+|:---:|:---|:---:|:---:|:---:|
+| [US-05] | Eu como administrador autenticado, quero adicionar outros administradores. #9 | 3 | Arthur Ribeiro |  |
+| [US-02] | Como usuário autenticado do sistema eu quero informar para qual o propósito irei usar a sala ao fazer uma reserva #76 | 2 | Danilo Félix |  |
+| [US-09] | Como usuário autenticado no sistema eu quero ver a lista de salas pela capacidade máxima de alunos #77 | 2 | Otávio Souza |  |
+| [US-12] | Como administrador autenticado, eu quero ver a lista de usuários cadastrados no sistema #92 |  | Thiago de Oliveira |  |
+|  | Como um administrador, eu gostaria de cadastrar novos usuários #90 | 3 | Arthur Ribeiro |  |
+
