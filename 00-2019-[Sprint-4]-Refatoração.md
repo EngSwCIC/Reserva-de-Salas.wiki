@@ -12,19 +12,19 @@
 ## Papéis dos membros
 
 **Scrum Master**
-* Amadeu Linhares 
+* Danilo Félix de Castro Pereira 
 
 **Product Owner**
-* Danilo Félix de Castro Pereira
+* Arthur Ribeiro
 
 **Desenvolvedor**
 * Otávio Souza de Oliveira
 
 **Desenvolvedor**
-* Arthur Ribeiro
-
-**Desenvolvedor**
 * Thiago de Oliveira Albuquerque
+
+**Nenhuma contribuição**
+* Amadeu Linhares
 
 ## Política de Branch
 **Branches criadas**
