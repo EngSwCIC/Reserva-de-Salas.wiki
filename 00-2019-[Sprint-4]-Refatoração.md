@@ -48,10 +48,9 @@
 * [US-17] Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação  
 
 ## Backlog da Sprint
-   Como o objetivo da sprint é refatorar tudo o que já foi feito anteriormente pelo grupo, o Backlog da Sprint será composto por todas as funcionalidades implementadas pela equipe que ao todo são 10. Segue abaixo: 
+   Como o objetivo da sprint é refatorar tudo o que já foi feito anteriormente pelo grupo, o Backlog da Sprint será composto por todas as funcionalidades implementadas pela equipe que ao todo são 9. Segue abaixo: 
 
 * [US-13] Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética #93
-* [US-14] Como administrador autenticado, eu quero visualizar o cadastro de um usuário #94
 * [US-15] Como administrador autenticado, eu quero pesquisar os usuários listados pelo nome #95
 * [US-16] Como administrador autenticado, eu quero pesquisar os usuários listados pelo curso #96
 * [US-17] Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação #97
@@ -65,6 +64,10 @@
 * [US-12] Como administrador autenticado, eu quero ver a lista de usuários cadastrados no sistema #92
 
 * Como um administrador, eu gostaria de cadastrar novos usuários #90
+
+## Diagrama UML gerado pela ferramenta railroady
+
+![](doc/controllers_brief.svg)
 
 # Conclusão
 
