@@ -79,11 +79,11 @@
 **2.** A funcionalidade de cadastrar um usuário, como administrador autenticado, será mantida como já está implementada, pois não é uma prioridade atribuí-la ao gerenciamento, por enquanto.
 
 ### Histórias de usuário
-| Id | História de usuário | Pontuação | Responsável | Situação |
+| Id | História de usuário | Pontuação | Responsável |
 |:---:|:---|:---:|:---:|:---:|
-| [US-05] | Eu como administrador autenticado, quero adicionar outros administradores. #9 | 3 | Arthur Ribeiro | Finalizada |
-| [US-02] | Como usuário autenticado do sistema eu quero informar para qual o propósito irei usar a sala ao fazer uma reserva #76 | 2 | Danilo Félix | Finalizada |
-| [US-09] | Como usuário autenticado no sistema eu quero ver a lista de salas pela capacidade máxima de alunos #77 | 2 | Otávio Souza | Finalizada |
-| [US-12] | Como administrador autenticado, eu quero ver a lista de usuários cadastrados no sistema #92 |  | Thiago de Oliveira | Finalizada |
-|  | Como um administrador, eu gostaria de cadastrar novos usuários #90 | 3 | Arthur Ribeiro | Finalizada |
+| [US-05] | Eu como administrador autenticado, quero adicionar outros administradores. #9 | 3 | Arthur Ribeiro | 
+| [US-02] | Como usuário autenticado do sistema eu quero informar para qual o propósito irei usar a sala ao fazer uma reserva #76 | 2 | Arthur Ribeiro | 
+| [US-09] | Como usuário autenticado no sistema eu quero ver a lista de salas pela capacidade máxima de alunos #77 | 2 | Arthur Ribeiro |
+| [US-12] | Como administrador autenticado, eu quero ver a lista de usuários cadastrados no sistema #92 | 2 | Otávio Souza |
+|  | Como um administrador, eu gostaria de cadastrar novos usuários #90 | 3 | Arthur Ribeiro |
 
