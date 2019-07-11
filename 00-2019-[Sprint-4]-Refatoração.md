@@ -65,7 +65,9 @@
 
 * Como um administrador, eu gostaria de cadastrar novos usuários #90
 
-## Cyclometric Complexity (Complexidade dos controllers criados ou alterados para as features feitas)
+## Cyclometric Complexity 
+
+### Complexidade dos controllers criados ou alterados para as features feitas
 
 ## Diagramas UML gerado pela ferramenta railroady
 
