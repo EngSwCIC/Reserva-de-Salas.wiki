@@ -60,4 +60,4 @@
 | [US-13] | Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética #93 | 3 | Otávio Souza | 
 | [US-15] | Como administrador autenticado, eu quero pesquisar os usuários listados pelo nome #95 | 3 | Otávio Souza | 
 | [US-16] | Como administrador autenticado, eu quero pesquisar os usuários listados pelo curso #96 | 3 | Otávio Souza | 
-| [US-17] | Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação #97 | 3 | Otávio Souza | 
+| [US-17] | Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação #97 | 3 | Otávio Souza |  
