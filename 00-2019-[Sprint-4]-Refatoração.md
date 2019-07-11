@@ -67,7 +67,7 @@
 
 ## Diagrama UML gerado pela ferramenta railroady
 
-![](home/otavio/Documentos/rails/controllers_brief.jpg)
+![](/home/otavio/Documentos/rails/controllers_brief.jpg)
 
 # Conclusão
 
