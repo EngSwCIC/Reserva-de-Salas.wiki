@@ -65,6 +65,8 @@
 
 * Como um administrador, eu gostaria de cadastrar novos usuários #90
 
+## Cyclometric Complexity (Complexidade dos controllers criados ou alterados para as features feitas)
+
 ## Diagramas UML gerado pela ferramenta railroady
 
 * Controllers Brief:
@@ -83,9 +85,9 @@
 
 ![models_complete](https://user-images.githubusercontent.com/19155302/61052816-9036bc80-a3c2-11e9-80d4-f08d13b6d4d8.jpg)
 
-# Conclusão
+## Conclusão
 
-<p> Com a finalização do projeto, podemos destacar principalmente as dificuldades encontradas e o que aprendemos ao realizar esse projeto utilizando Scrum que é metologia ágil para gestão e planejamento de projetos de software.</p> 
-<p> As principais dificuldades encontradas para a realização do projeto foram planejamentos e a distribuição de papéis para cada sprint, houveram muitos dificuldades de alguns membros do grupo em realizar o papel a que era devido.</p>
-<p> Porém por outro lado houve muitos aprendizados referentes ao modelo de gestão do projeto utilizando a plataforma github, para criação das funcionalidades previstas em branches separadas, para gestão do grupo com as histórias de usuário e na refatoração do projeto com a junção de todas as funcionalidades. Além do aprendizado referente ao BDD e TDD e sua devida importância, para garantir a integridade de código e se funcionalidade requerida esta de acordo com o que foi proposto.</p>  
+Com a finalização do projeto, podemos destacar principalmente as dificuldades encontradas e o que aprendemos ao realizar esse projeto utilizando Scrum que é metologia ágil para gestão e planejamento de projetos de software. 
+As principais dificuldades encontradas para a realização do projeto foram planejamentos e a distribuição de papéis para cada sprint, houveram muitos dificuldades de alguns membros do grupo em realizar o papel a que era devido.
+Porém por outro lado houve muitos aprendizados referentes ao modelo de gestão do projeto utilizando a plataforma github, para criação das funcionalidades previstas em branches separadas, para gestão do grupo com as histórias de usuário e na refatoração do projeto com a junção de todas as funcionalidades. Além do aprendizado referente ao BDD e TDD e sua devida importância, para garantir a integridade de código e se funcionalidade requerida esta de acordo com o que foi proposto.</p>  
 
