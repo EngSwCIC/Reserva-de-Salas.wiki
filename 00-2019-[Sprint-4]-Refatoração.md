@@ -67,11 +67,19 @@
 
 ## Diagramas UML gerado pela ferramenta railroady
 
+* Controllers Brief:
+
 ![controllers_brief](https://user-images.githubusercontent.com/19155302/61052662-42ba4f80-a3c2-11e9-900b-9089097c665a.jpg)
+
+* Controllers Complete
 
 ![controllers_complete](https://user-images.githubusercontent.com/19155302/61052743-6087b480-a3c2-11e9-853f-73a856a54105.jpg)
 
+* Models Brief
+
 ![models_brief](https://user-images.githubusercontent.com/19155302/61052796-8614be00-a3c2-11e9-9f97-b13fbba48049.jpg)
+
+*Models Complete
 
 ![models_complete](https://user-images.githubusercontent.com/19155302/61052816-9036bc80-a3c2-11e9-80d4-f08d13b6d4d8.jpg)
 
