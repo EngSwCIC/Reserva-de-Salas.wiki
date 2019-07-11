@@ -7,6 +7,9 @@
 * Arthur Ribeiro
 * Otávio
 
+### Branch de desenvolvimento contida todas as funcionalidades implementadas
+* dev01-19
+
 ### Papéis de cada membro durante a Sprint
 **Scrum Master**
 * Arthur Ribeiro
