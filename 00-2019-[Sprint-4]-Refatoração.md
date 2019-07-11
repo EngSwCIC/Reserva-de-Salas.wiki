@@ -69,6 +69,14 @@
 
 ### Complexidade dos controllers criados ou alterados para as features feitas
 
+![RegistrationController](https://user-images.githubusercontent.com/19155302/61059310-2b359380-a3cf-11e9-80d4-881df6493f4e.png)
+
+![RoomsController](https://user-images.githubusercontent.com/19155302/61059363-430d1780-a3cf-11e9-97b1-ec553c23f073.png)
+
+![AppointmentsController](https://user-images.githubusercontent.com/19155302/61059395-50c29d00-a3cf-11e9-99de-3e59e7d70e41.png)
+
+![UsersController](https://user-images.githubusercontent.com/19155302/61059459-646e0380-a3cf-11e9-8f89-e4101a3f9678.png)
+
 ## Diagramas UML gerado pela ferramenta railroady
 
 * Controllers Brief:
