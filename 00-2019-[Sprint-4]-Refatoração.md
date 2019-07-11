@@ -67,7 +67,7 @@
 
 ## Diagrama UML gerado pela ferramenta railroady
 
-![](/home/otavio/Documentos/rails/Reserva-de-Salas/doc/controllers_brief.svg)
+![](Documentos/rails/Reserva-de-Salas/doc/controllers_brief.svg)
 
 # Conclusão
 
