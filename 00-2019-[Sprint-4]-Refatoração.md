@@ -68,6 +68,7 @@
 ## Cyclometric Complexity 
 
 ### Complexidade dos controllers criados ou alterados para as features feitas
+* Todas as marcações de vermelho são referentes aos métodos que foram modificados para a conclusão da respectiva feature, os outros métodos já estavam presentes no projetos e não houve necessidade de modificações. 
 
 ![RegistrationController](https://user-images.githubusercontent.com/19155302/61059310-2b359380-a3cf-11e9-80d4-881df6493f4e.png)
 
@@ -97,7 +98,9 @@
 
 ## Conclusão
 
-Com a finalização do projeto, podemos destacar principalmente as dificuldades encontradas e o que aprendemos ao realizar esse projeto utilizando Scrum que é metologia ágil para gestão e planejamento de projetos de software. 
+Com a finalização do projeto, podemos destacar principalmente as dificuldades encontradas e o que aprendemos ao realizar esse projeto utilizando Scrum que é metologia ágil para gestão e planejamento de projetos de software.
+ 
 As principais dificuldades encontradas para a realização do projeto foram planejamentos e a distribuição de papéis para cada sprint, houveram muitos dificuldades de alguns membros do grupo em realizar o papel a que era devido.
-Porém por outro lado houve muitos aprendizados referentes ao modelo de gestão do projeto utilizando a plataforma github, para criação das funcionalidades previstas em branches separadas, para gestão do grupo com as histórias de usuário e na refatoração do projeto com a junção de todas as funcionalidades. Além do aprendizado referente ao BDD e TDD e sua devida importância, para garantir a integridade de código e se funcionalidade requerida esta de acordo com o que foi proposto.</p>  
+
+Porém por outro lado houve muitos aprendizados referentes ao modelo de gestão do projeto utilizando a plataforma github, para criação das funcionalidades previstas em branches separadas, para gestão do grupo com as histórias de usuário e na refatoração do projeto com a junção de todas as funcionalidades. Além do aprendizado referente ao BDD e TDD e sua devida importância, para garantir a integridade de código e se funcionalidade requerida esta de acordo com o que foi proposto. 
 
