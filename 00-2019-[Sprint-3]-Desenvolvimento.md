@@ -50,7 +50,6 @@
 ## Backlog da Sprint
 
 * [US-13] Como administrador autenticado, eu quero listar os usuários cadastrados pelo nome, em ordem alfabética #93
-* [US-14] Como administrador autenticado, eu quero visualizar o cadastro de um usuário #94
 * [US-15] Como administrador autenticado, eu quero pesquisar os usuários listados pelo nome #95
 * [US-16] Como administrador autenticado, eu quero pesquisar os usuários listados pelo curso #96
 * [US-17] Como administrador autenticado, eu quero pesquisar os usuários listados pelo número de identificação #97 
