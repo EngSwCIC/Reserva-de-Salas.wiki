@@ -79,7 +79,7 @@
 
 ![models_brief](https://user-images.githubusercontent.com/19155302/61052796-8614be00-a3c2-11e9-9f97-b13fbba48049.jpg)
 
-*Models Complete
+* Models Complete
 
 ![models_complete](https://user-images.githubusercontent.com/19155302/61052816-9036bc80-a3c2-11e9-80d4-f08d13b6d4d8.jpg)
 
